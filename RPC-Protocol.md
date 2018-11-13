@@ -11,49 +11,124 @@
 
 in:
 
-N/A
+* N/A
 
 out:
 
 * `dataServerAddress: string`
 * `dataExchange: string`
-* `config: dict`
+* `config: object`
 
-### source.metrics_list
+### ~~source.metrics_list~~
 
-### source.declare_metrics
+Deprecated, remove
 
-## db
-
-### db.register
-
-## transformer
-
-### transformer.register
+### source.declare_metrics (source -> manager)
 
 in:
 
-N/A
+* `metrics: array or object`
+* If `metrics` is `array`, list of metric ids that are provided by the source
+* If `metrics` is `object`, key is metric id, value is any kind of meta data
+
+out:
+
+* N/A
+
+## db
+
+### db.register (db -> manager)
+
+in:
+
+* N/A
+
+out:
+
+* `dataServerAddress: string`
+* `dataQueue: string`
+* `historyQueue: string`
+* `config: object`
+
+## transformer
+
+### transformer.register (transformer -> manager
+
+in:
+
+* N/A
 
 out:
 
 * `dataServerAddress: string`
 * `dataExchange: string`
 * `dataQueue: string`
-* `config: dict`
+* `config: object`
 
-### transformer...metrics?
+### transformer.declare_metrics (transformer -> manager)
+
+in:
+
+* `metrics: array or object`
+* If `metrics` is `array`, list of metric ids that are provided by the source
+* If `metrics` is `object`, key is metric id, value is any kind of meta data
+
+out:
+
+* N/A
 
 ## history
 
 ### history.register
 
-### history.get_metric_list
+### ~~history.get_metric_list~~
+
+Deprecated, remove
+
+### history.get_metrics
+
+* `selector: string` (optional, regex for filtering)
+* `format: string` (optional, `"array"` or `"object"`, default: `"array"`)
+
+out:
+
+* `metrics: array or object` (as requested by `format`)
+* If `metrics` is `array`, list of metric ids that are provided by the source
+* If `metrics` is `object`, key is metric id, value is any kind of meta data
 
 ## sink
 
-### subscribe
+### sink.subscribe (sink or subscriber -> manager)
 
-### unsubscribe
+in:
 
-### release
+* `metrics: array` list of routing keys for binding a new queue
+
+out:
+
+* `dataServerAddress: string`
+* `dataQueue: string`
+* `metrics: array` (unused)
+
+### sink.unsubscribe (sink -> manager)
+
+in:
+
+* `dataQueue: string` data queue to stop sending new messages to
+* `metrics: array` list of routing keys no longer bound to the queue (should be all)
+
+The manager sends a `type="end"` message after unbinding the routing keys to indicate that no more messages will arrive at this queue.
+
+out:
+
+* `dataServerAddress: string`
+
+### sink.release (sink -> manager)
+
+in:
+
+* `dataQueue: string` queue to be deleted
+
+out:
+
+* N/A
