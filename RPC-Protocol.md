@@ -132,3 +132,16 @@ in:
 out:
 
 * N/A
+
+## General
+
+### discover (manager -> any client)
+
+in:
+
+* N/A
+
+out:
+
+* TODO unifiy/document
+
