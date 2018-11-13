@@ -52,7 +52,7 @@ out:
 
 ## transformer
 
-### transformer.register (transformer -> manager
+### transformer.register (transformer -> manager)
 
 in:
 
