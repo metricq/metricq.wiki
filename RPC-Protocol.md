@@ -103,6 +103,7 @@ out:
 in:
 
 * `metrics: array` list of routing keys for binding a new queue
+* `dataQueue: string` (optional) use if we want to add to existing queue
 
 out:
 
@@ -116,8 +117,9 @@ in:
 
 * `dataQueue: string` data queue to stop sending new messages to
 * `metrics: array` list of routing keys no longer bound to the queue (should be all)
+* `end: bool` (optional, default true)  send the end message
 
-The manager sends a `type="end"` message after unbinding the routing keys to indicate that no more messages will arrive at this queue.
+If `end==true` The manager sends a `type="end"` message after unbinding the routing keys to indicate that no more messages will arrive at this queue.
 
 out:
 
