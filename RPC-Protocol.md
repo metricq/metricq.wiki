@@ -147,3 +147,14 @@ out:
 
 * TODO unifiy/document
 
+### config (manager -> any client who is interested in a config)
+
+This is the dynamic equivalent to a 'config' attribute from a '*.register' return.
+
+in:
+
+* variable
+
+out:
+
+* N/A
