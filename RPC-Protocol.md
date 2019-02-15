@@ -104,12 +104,13 @@ in:
 
 * `metrics: array` list of routing keys for binding a new queue
 * `dataQueue: string` (optional) use if we want to add to existing queue
+* `metadata: bool` (optional, default True) include metadata in response
 
 out:
 
 * `dataServerAddress: string`
 * `dataQueue: string`
-* `metrics: array` (unused)
+* `metrics: object or array` if metadata is True, object {metric: metadata}, otherwise array of [metric]
 
 ### sink.unsubscribe (sink -> manager)
 
