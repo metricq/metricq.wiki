@@ -81,6 +81,17 @@ out:
 
 ### history.register
 
+in:
+
+* N/A
+
+out:
+
+* `historyServerAddress: string`
+* `historyExchange: string`
+* `historyQueue: string`
+* `config: object`
+
 ### ~~history.get_metric_list~~
 
 Deprecated, remove
