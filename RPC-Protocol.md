@@ -159,6 +159,7 @@ out:
 * `dataExchange: string`
 * `dataQueue: string`
 * `config: object`
+* `metrics: object with {metric: metadata}`
 
 ### transformer.declare_metrics (transformer -> manager)
 
