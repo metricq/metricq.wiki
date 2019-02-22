@@ -155,10 +155,18 @@ in:
 
 out:
 
-* `dataServerAddress: string`
-* `dataExchange: string`
-* `dataQueue: string`
 * `config: object`
+
+### transformer.subscribe (transformer -> manager)
+
+in:
+
+* `metrics: array`
+
+out:
+
+* `dataServerAddress: string`
+* `dataQueue: string`
 * `metrics: object with {metric: metadata}`
 
 ### transformer.declare_metrics (transformer -> manager)
