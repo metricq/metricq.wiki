@@ -5,9 +5,9 @@
 * The token of the sender is encoded in the `app_id` header.
 * All commands use `function` attribute in JSON for the command.
 
-## source
+## General
 
-### source.register (source->manager)
+### discover (manager -> any client)
 
 in:
 
@@ -15,21 +15,15 @@ in:
 
 out:
 
-* `dataServerAddress: string`
-* `dataExchange: string`
-* `config: object`
+* TODO unifiy/document
 
-### ~~source.metrics_list~~
+### config (manager -> any client who is interested in a config)
 
-Deprecated, remove
-
-### source.declare_metrics (source -> manager)
+This is the dynamic equivalent to a 'config' attribute from a '*.register' return.
 
 in:
 
-* `metrics: array or object`
-* If `metrics` is `array`, list of metric ids that are provided by the source
-* If `metrics` is `object`, key is metric id, value is any kind of meta data
+* variable
 
 out:
 
@@ -49,33 +43,6 @@ out:
 * `dataQueue: string`
 * `historyQueue: string`
 * `config: object`
-
-## transformer
-
-### transformer.register (transformer -> manager)
-
-in:
-
-* N/A
-
-out:
-
-* `dataServerAddress: string`
-* `dataExchange: string`
-* `dataQueue: string`
-* `config: object`
-
-### transformer.declare_metrics (transformer -> manager)
-
-in:
-
-* `metrics: array or object`
-* If `metrics` is `array`, list of metric ids that are provided by the source
-* If `metrics` is `object`, key is metric id, value is any kind of meta data
-
-out:
-
-* N/A
 
 ## history
 
@@ -106,6 +73,7 @@ out:
 * `metrics: array or object` (as requested by `format`)
 * If `metrics` is `array`, list of metric ids that are provided by the source
 * If `metrics` is `object`, key is metric id, value is any kind of meta data
+
 
 ## sink
 
@@ -147,9 +115,9 @@ out:
 
 * N/A
 
-## General
+## source
 
-### discover (manager -> any client)
+### source.register (source->manager)
 
 in:
 
@@ -157,15 +125,48 @@ in:
 
 out:
 
-* TODO unifiy/document
+* `dataServerAddress: string`
+* `dataExchange: string`
+* `config: object`
 
-### config (manager -> any client who is interested in a config)
+### ~~source.metrics_list~~
 
-This is the dynamic equivalent to a 'config' attribute from a '*.register' return.
+Deprecated, remove
+
+### source.declare_metrics (source -> manager)
 
 in:
 
-* variable
+* `metrics: array or object`
+* If `metrics` is `array`, list of metric ids that are provided by the source
+* If `metrics` is `object`, key is metric id, value is any kind of meta data
+
+out:
+
+* N/A
+
+## transformer
+
+### transformer.register (transformer -> manager)
+
+in:
+
+* N/A
+
+out:
+
+* `dataServerAddress: string`
+* `dataExchange: string`
+* `dataQueue: string`
+* `config: object`
+
+### transformer.declare_metrics (transformer -> manager)
+
+in:
+
+* `metrics: array or object`
+* If `metrics` is `array`, list of metric ids that are provided by the source
+* If `metrics` is `object`, key is metric id, value is any kind of meta data
 
 out:
 
