@@ -104,6 +104,7 @@ If `end==true` The manager sends a `type="end"` message after unbinding the rout
 out:
 
 * `dataServerAddress: string`
+* `metrics: object` object with structure {metric: metadata}
 
 ### sink.release (sink -> manager)
 
