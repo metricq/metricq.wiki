@@ -43,6 +43,7 @@ out:
 * `dataQueue: string`
 * `historyQueue: string`
 * `config: object`
+* `metrics: object with {metric: metadata}`
 
 ## history
 
