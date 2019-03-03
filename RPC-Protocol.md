@@ -35,7 +35,7 @@ out:
 
 in:
 
-* N/A
+* `metadata: bool ` (optional, default False) include metadata in response
 
 out:
 
@@ -43,7 +43,7 @@ out:
 * `dataQueue: string`
 * `historyQueue: string`
 * `config: object`
-* `metrics: object with {metric: metadata}`
+* `metrics: object with {metric: metadata}` only included if `metadata` set
 
 ## history
 
