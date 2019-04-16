@@ -78,7 +78,7 @@ out:
 
 ## sink
 
-### source.register (sink->manager)
+### sink.register (sink->manager)
 
 in:
 
