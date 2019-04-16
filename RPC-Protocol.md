@@ -78,6 +78,17 @@ out:
 
 ## sink
 
+### source.register (sink->manager)
+
+in:
+
+* N/A
+
+out:
+
+* `dataServerAddress: string`
+* `config: object`
+
 ### sink.subscribe (sink or subscriber -> manager)
 
 in:
