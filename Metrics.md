@@ -1,4 +1,4 @@
-A metric identifies one specific measurand<sup>[[1]](#vim)</sup> that is repeatedly measured over time.
+A metric identifies one specific measurand<sup>[[1]](#vim)</sup> that is repeatedly measured over time. A specific metric shall not be provided by two different sources.
 
 ## Selecting good metric names
 
