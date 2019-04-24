@@ -1,3 +1,5 @@
+A metric identifies one specific measurand<sup>[[1]](#vim)</sup> that is repeatedly measured over time.
+
 ## Selecting good metric names
 
 Metrics have a unique name which is composed of fragments separated by dots (`.`).
