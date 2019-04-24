@@ -8,7 +8,7 @@ Components of multiple metrics form a tree, presenting a hierarchy with the firs
 Typically, the last fragment specifies a measured quantity, where the others specify a system component or location.
 > The measured quantity is a property of a phenomenon, body, or substance, where the property has a magnitude that can be expressed as a number and a reference.<sup>[[1]](#vim)</sup>
 
-Each fragment should be formatted in `snail_case`.
+While fragments should be concise if possible, `snake_case` should be used if multiple words are necessary for a single fragment.
 An example name would be `elab.ariel.s0.dram.power`, where `elab` is the name of a laboratory, `ariel` a hostname, `s0` short for the first socket, `dram` for the memory within the socket, and `power` is the measured quantity.
 The hierarchy in the naming, allows to easily refer to a set of metrics, e.g. all metrics for `elab.ariel`.
 
@@ -29,4 +29,4 @@ Examples for good names are:
 Of course there are exceptions.
 Sometimes it can be helpful to add a modifying postfix, e.g. for different variants of the same quantity, e.g. wideband measurement.
 
-<a name="#vim">[1]</a> From _Manual (vim) International vocabulary of metrology - Basic and general concepts and associated terms (VIM) Vocabulaire international de metrologie - Concepts fondamentaux et generaux et termes associes (VIM), JCGM, JCGM, 2012_
+<sup><a name="vim">[1]</a> [Manual (vim) International vocabulary of metrology - Basic and general concepts and associated terms (VIM)](https://jcgm.bipm.org/vim/en/index.html) Vocabulaire international de metrologie - Concepts fondamentaux et generaux et termes associes (VIM), JCGM, JCGM, 2012</sup>
