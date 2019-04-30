@@ -68,6 +68,7 @@ Deprecated, remove
 
 * `selector: string` (optional, regex for filtering)
 * `format: string` (optional, `"array"` or `"object"`, default: `"array"`)
+* `historic: bool` (optional, limit result to either historic or non-historic metrics)
 
 out:
 
