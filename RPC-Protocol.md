@@ -66,7 +66,7 @@ Deprecated, remove
 
 ### history.get_metrics
 
-* `selector: string` (optional, regex for filtering)
+* `selector: string or array` (optional, string: regex for filtering, array: list of names)
 * `format: string` (optional, `"array"` or `"object"`, default: `"array"`)
 * `historic: bool` (optional, limit result to either historic or non-historic metrics)
 
