@@ -29,6 +29,18 @@ out:
 
 * N/A
 
+### get_metrics (any client -> manager)
+
+* `selector: string or array` (optional, string: regex for filtering, array: list of names)
+* `format: string` (optional, `"array"` or `"object"`, default: `"array"`)
+* `historic: bool` (optional, limit result to either historic (`true`) or non-historic metrics (`false`), omit or use `null` for no filtering)
+
+out:
+
+* `metrics: array or object` (as requested by `format`)
+* If `metrics` is `array`, list of metric ids that are provided by the source
+* If `metrics` is `object`, key is metric id, value is any kind of meta data
+
 ## db
 
 ### db.register (db -> manager)
@@ -64,18 +76,9 @@ out:
 
 Deprecated, remove
 
-### history.get_metrics
+### ~~history.get_metrics~~
 
-* `selector: string or array` (optional, string: regex for filtering, array: list of names)
-* `format: string` (optional, `"array"` or `"object"`, default: `"array"`)
-* `historic: bool` (optional, limit result to either historic or non-historic metrics)
-
-out:
-
-* `metrics: array or object` (as requested by `format`)
-* If `metrics` is `array`, list of metric ids that are provided by the source
-* If `metrics` is `object`, key is metric id, value is any kind of meta data
-
+Deprecated, use `get_metrics`
 
 ## sink
 
