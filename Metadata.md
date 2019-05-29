@@ -5,6 +5,7 @@ The metadata for each metric is a JSON object. Some fields are reserved, others 
 * `unit: string`: The unit symbol according to [SI](https://www.bipm.org/utils/common/pdf/si_brochure_8_en.pdf). E.g. `"V"` for voltage or `"s"` for time. If necessary, the SI prefix is included, e.g. `"kV"`, `"ms"`, or `'"kiB/s"`. _Dimensionless_ quantities, e.g. counts or ratios use either an empty string `""` or the appropriate symbol e.g. `"rad"`. That is, the SI unit `1` is omitted as it is typically not shown.
 * `rate: number (double)`: The rate in `Sa/s` or `Hz` at which new values of this metric are typically produced. This does not necessarily need to be a (perfect) constant rate.
 * `scope: string`: One of `last`, `next`, or `point`. This describes the temporal validity of a single measurement value.
+* `quantity: string`: measured quantity, ideally this is the same as the last segment of the metric name (e.g. `power`, `temperature`, ...)
 * `description: string`: Human readable description of the measured quantity.
 
 ## Reserved fields
