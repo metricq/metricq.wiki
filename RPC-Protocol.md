@@ -21,9 +21,7 @@ out:
 
 This is the dynamic equivalent to a 'config' attribute from a '*.register' return.
 
-in:
-
-* `config: object`
+in: the `config: object` as a whole
 
 out:
 
