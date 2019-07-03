@@ -13,9 +13,11 @@ in:
 
 * N/A
 
-out:
+out [NOT YET FINAL]:
 
-* TODO unifiy/document
+* `alive: bool`
+* `current_time: ISO date`
+* `starting_time: ISO date`
 
 ### config (manager -> any client who is interested in a config)
 
