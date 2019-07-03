@@ -23,7 +23,7 @@ This is the dynamic equivalent to a 'config' attribute from a '*.register' retur
 
 in:
 
-* variable
+* `config: object`
 
 out:
 
