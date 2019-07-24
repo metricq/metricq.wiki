@@ -40,11 +40,11 @@ out:
 out:
 
 * `metrics: array or object` (as requested by `format`)
-* If `metrics` is `array`, list of metric ids that are provided by the source
-* If `metrics` is `object`, key is metric id, value is any kind of meta data
+* If `metrics` is an `array`, list of metric ids that are provided by the source
+* If `metrics` is an `object`, an object where the key is metric id and value is an object with meta data
 
-`prefix` is only allowed if neither `selector` nor `historic` is given.
-If neither selector nor prefix is given, all metrics are returned.
+`prefix` is only allowed if `selector` is not given.
+If none of `selector`, `prefix`, or `historic` is given, all metrics are returned.
 
 ## db
 
