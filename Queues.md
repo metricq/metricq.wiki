@@ -1,4 +1,4 @@
-| Name                       | Features | Consumers             | Declared by | Vhost | Implemented |
+| Name                       | Features | Consumers             | Declared    | Vhost | Status      |
 |----------------------------|----------|-----------------------|-------------|-------|-------------|
 | {token}-rpc                | Excl     | all agents            | self        | /     | ?           |
 | {token}-data               | D, [ttl] | sink, db, transformer | manager     | /data | ?           |
