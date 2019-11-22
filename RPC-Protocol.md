@@ -46,6 +46,16 @@ out:
 `prefix` is only allowed if `selector` is not given.
 If none of `selector`, `prefix`, or `historic` is given, all metrics are returned.
 
+### get_configs (any client -> manager)
+
+* `selector: string or array` (optional, string: regex for filtering, array: list of names)
+
+out:
+
+* `configs: object with {token: config}`
+
+If `selector` is not given, all metrics are returned.
+
 ## db
 
 ### db.register (db -> manager)
