@@ -54,7 +54,7 @@ out:
 
 * `configs: object with {token: config}`
 
-If `selector` is not given, all metrics are returned.
+If `selector` is not given, all configs are returned.
 
 ## db
 
