@@ -1,6 +1,6 @@
 * Metrics
 - available metric :: metric, which could be provided by a source, but usually needs to be configured
-- provided metric :: metric, which is delivered to MetricQ by a source
+- active metric :: metric, which is delivered to MetricQ by a source
 - stored metric :: metric, which is stored in a database
 - combined metric :: metric, which is combined from other metrics
 - aggregated metric :: metric, which is created by downsampling an other metric
