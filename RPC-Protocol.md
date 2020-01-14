@@ -199,6 +199,7 @@ out:
 
 * `dataServerAddress: string`
 * `dataQueue: string`
+* `dataExchange: string`
 * `metrics: object with {metric: metadata}`
 
 ### transformer.declare_metrics (transformer -> manager)
