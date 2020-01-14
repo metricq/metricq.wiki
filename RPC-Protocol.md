@@ -187,6 +187,7 @@ in:
 
 out:
 
+* `dataExchange: string`
 * `config: object`
 
 ### transformer.subscribe (transformer -> manager)
@@ -199,7 +200,6 @@ out:
 
 * `dataServerAddress: string`
 * `dataQueue: string`
-* `dataExchange: string`
 * `metrics: object with {metric: metadata}`
 
 ### transformer.declare_metrics (transformer -> manager)
