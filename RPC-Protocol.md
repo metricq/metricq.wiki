@@ -78,7 +78,6 @@ in:
 
 * `metrics: array` The individual elements are either strings or a dict with `{name: <metric name>, input: <special input metric name>}`. In the latter case, queue bindings for the data queue will use `input`, while queue bindings for the history request queue will use `name`.
 * `metadata: bool` (optional, default True) include metadata in response
-* `message_ttl: number` (optional, default No TTL set) Add a message ttl to the queue. The number is given in seconds, maximum resolution is millisecond.
 
 out:
 
@@ -129,7 +128,6 @@ in:
 * `metrics: array` list of metrics / routing keys for binding a new queue
 * `dataQueue: string` (optional) use if we want to add to existing queue
 * `metadata: bool` (optional, default True) include metadata in response
-* `message_ttl: number` (optional, default No TTL set) Add a message ttl to the queue. The number is given in seconds, maximum resolution is millisecond.
 
 
 out:
@@ -212,7 +210,6 @@ in:
 
 * `metrics: array` list of metrics / routing keys for subscription`
 * `metadata: bool` (optional, default True) include metadata in response
-* `message_ttl: number` (optional, default No TTL set) Add a message ttl to the queue. The number is given in seconds, maximum resolution is millisecond.
 
 
 out:
