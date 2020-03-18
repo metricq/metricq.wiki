@@ -72,6 +72,19 @@ out:
 * `config: object`
 * `metrics: object with {metric: metadata}` only included if `metadata` set
 
+### db.subscribe (db -> manager)
+
+in:
+
+* `metrics: array` The individual elements are either strings or a dict with `{name: <metric name>, input: <special input metric name>}`. In the latter case, queue bindings for the data queue will use `input`, while queue bindings for the history request queue will use `name`.
+* `metadata: bool` (optional, default True) include metadata in response
+
+out:
+
+* `dataServerAddress: string`
+* `dataQueue: string`
+* `metrics: object or array` if metadata is True, object {metric: metadata}, otherwise array of [metric]
+
 ## history
 
 ### history.register
@@ -112,7 +125,7 @@ out:
 
 in:
 
-* `metrics: array` list of routing keys for binding a new queue
+* `metrics: array` list of metrics / routing keys for binding a new queue
 * `dataQueue: string` (optional) use if we want to add to existing queue
 * `metadata: bool` (optional, default True) include metadata in response
 
@@ -127,7 +140,7 @@ out:
 in:
 
 * `dataQueue: string` data queue to stop sending new messages to
-* `metrics: array` list of routing keys no longer bound to the queue (should be all)
+* `metrics: array` list of metrics / routing keys no longer bound to the queue (should be all)
 * `end: bool` (optional, default true)  send the end message
 
 If `end==true` The manager sends a `type="end"` message after unbinding the routing keys to indicate that no more messages will arrive at this queue.
@@ -194,13 +207,14 @@ out:
 
 in:
 
-* `metrics: array`
+* `metrics: array` list of metrics / routing keys for subscription`
+* `metadata: bool` (optional, default True) include metadata in response
 
 out:
 
 * `dataServerAddress: string`
 * `dataQueue: string`
-* `metrics: object with {metric: metadata}`
+* `metrics: object or array` if metadata is True, object {metric: metadata}, otherwise array of [metric]
 
 ### transformer.declare_metrics (transformer -> manager)
 
