@@ -62,15 +62,12 @@ If `selector` is not given, all configs are returned.
 
 in:
 
-* `metadata: bool ` (optional, default False) include metadata in response
-
 out:
 
 * `dataServerAddress: string`
 * `dataQueue: string`
 * `historyQueue: string`
 * `config: object`
-* `metrics: object with {metric: metadata}` only included if `metadata` set
 
 ### db.subscribe (db -> manager)
 
