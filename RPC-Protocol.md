@@ -61,6 +61,7 @@ If `selector` is not given, all configs are returned.
 ### db.register (db -> manager)
 
 in:
+* N/A
 
 out:
 
