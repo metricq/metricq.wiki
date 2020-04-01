@@ -4,6 +4,9 @@
 * Command parameters and return in JSON are in `lowerCamelCase`.
 * The token of the sender is encoded in the `app_id` header.
 * All commands use `function` attribute in JSON for the command.
+* All `dataServerAddress` strings may be either
+  * A full amqp(s) url. In that case, clients add their own credentials from the management address
+  * A simple string containing a vhost. In that case, clients use the management address as base and change only the vhost
 
 ## General
 
@@ -93,7 +96,7 @@ in:
 
 out:
 
-* `historyServerAddress: string`
+* `dataServerAddress: string`
 * `historyExchange: string`
 * `historyQueue: string`
 * `config: object`
