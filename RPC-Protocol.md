@@ -12,15 +12,18 @@
 
 ### discover (manager -> any client)
 
+A broadcast request to any client on the network. Clients respond with their status (alive/dead?) and with information on how long they have been running.
+
 in:
 
 * N/A
 
-out [NOT YET FINAL]:
+out:
 
-* `alive: bool`
-* `current_time: ISO date`
-* `starting_time: ISO date`
+* `alive: bool` (optional, assume client is alive if missing)
+* `currentTime: ISO date` (optional)
+* `startingTime: ISO date` (optional)
+* `uptime: number of nanoseconds` (optionial, assume number of nanoseconds between `startingTime` and `currentTime`)
 
 ### config (manager -> any client who is interested in a config)
 
