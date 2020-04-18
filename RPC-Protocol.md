@@ -6,7 +6,7 @@
 * All commands use `function` attribute in JSON for the command.
 * All `dataServerAddress` strings may be either
   * A full amqp(s) url. In that case, clients add their own credentials from the management address
-  * A string beginning with `/` containing a vhost. In that case, clients use the management address as base and change only the vhost
+  * A string beginning with `vhost:` followed by the name of a vhost. In that case, clients use the management address as base and change only the vhost
 
 ## General
 
