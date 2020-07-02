@@ -23,7 +23,7 @@ out:
 * `alive: bool` (optional, assume client is alive if missing)
 * `currentTime: ISO date` (optional)
 * `startingTime: ISO date` (optional)
-* `uptime: number of nanoseconds` (optionial, assume number of nanoseconds between `startingTime` and `currentTime`)
+* `uptime: number of seconds` (optional, assume number of seconds between `startingTime` and `currentTime`)
 
 ### config (manager -> any client who is interested in a config)
 
