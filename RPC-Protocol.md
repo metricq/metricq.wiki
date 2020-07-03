@@ -24,6 +24,7 @@ out:
 * `currentTime: ISO date` (optional)
 * `startingTime: ISO date` (optional)
 * `uptime: number of seconds` (optional, assume number of seconds between `startingTime` and `currentTime`)
+* `metricqVersion: string` (optional, a free-form version string of the client-library in use, e.g. `"metricq-python/1.1.5"`)
 
 ### config (manager -> any client who is interested in a config)
 
