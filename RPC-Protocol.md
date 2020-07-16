@@ -1,3 +1,5 @@
+_Have a look [here](https://metricq.github.io/metricq-rpc-docs) for a interactive version of this document._
+
 # Commands
 
 * Command names are in `prefix.snake_case`.
