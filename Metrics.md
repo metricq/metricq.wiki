@@ -14,7 +14,7 @@ The hierarchy in the naming, allows to easily refer to a set of metrics, e.g. al
 
 Metric names can contain all alphanumerical characters and some others.
 Invalid characters are `/`, `\`, ` ` (space), `*`, and `#`.
-The metric name must not be longer than 255 characters.
+The metric name must not be longer than 255 bytes.
 While a larger set of names are still valid choices, a good metric name should match the following regular expression:
 
 ```
