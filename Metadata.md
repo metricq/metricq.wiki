@@ -1,1 +1,1 @@
-Documentation moved to [here](https://metricq.github.io/metricq-python/metadata.html).
+Documentation moved to >>>[here](https://metricq.github.io/metricq-python/metadata.html)<<<.
