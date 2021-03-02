@@ -4,3 +4,5 @@
 - historic metric :: metric, which is stored in a database
 - combined metric :: metric, which is combined from other metrics
 - aggregated metric :: metric, which is created by downsampling an other metric
+
+See also [MetricQ Python Glossary](https://metricq.github.io/metricq-python/glossary.html)
