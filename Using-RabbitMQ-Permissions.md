@@ -12,9 +12,9 @@ For an overview of the available permissions, please refer to https://www.rabbit
 
 > Fun fact: Setting all permissions for a vhost to `^$` is technically different from setting no permissions at all, assuming permission for another vhost is also set.
 
-## Permissions for all Clients
+## Permissions for all clients
 
-Before a client performs any action, it needs to establish a management connection. This process requires a few steps, which therefore require a list of certain permissions.
+Before a client performs any action, it needs to establish a management connection. This process requires a few steps, which therefore require a list of certain permissions. All of this applies exclusively to the management vhost.
 
 1. The client needs to declare its RPC queue, requiring the `queue.declare` permission. The RPC queue is usually called `TOKEN-rpc`, where `TOKEN` is the token possibly followed by a randomly generated UUID. 
 2. The client binds the RPC queue to the broadcast exchange, requiring the `queue.bind` permission. The exchange is called `metricq.broadcast`.
@@ -26,3 +26,4 @@ After that, the management connection is established. But, to be able to respond
 
 ## Permissions for a Sink
 
+A sink is comparatively simple regarding permissions. The only required permission is to read on the data queue, which is on the data vhost. The data queue is usually called `TOKEN-data`.
