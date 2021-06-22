@@ -11,4 +11,5 @@
 * Architecture
   * [RabbitMQ Queues](/metricq/metricq/wiki/Queues)
   * [Credit flow optimization](/metricq/metricq/wiki/RabbitMQ-credit-flow-optimization)
+  * [Cluster upgrade without data loss](/metricq/metricq/wiki/Cluster-upgrade-without-loss-of-data)
 * [Wording](/metricq/metricq/wiki/Wording)
