@@ -43,7 +43,6 @@ Steps to take:
 3. Remove all *HA-mode policy* set in steps 1  and 2.
 4. Rebalance queues across the cluser (they are now all on `rabbit0`):
 
-
-        ```sh
-        [root@rabbit0]: rabbitmq-upgrade post_upgrade
-        ```
+    ```sh
+    [root@rabbit0]: rabbitmq-upgrade post_upgrade
+    ```
