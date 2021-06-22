@@ -46,3 +46,11 @@ Steps to take:
     ```sh
     [root@rabbit0]: rabbitmq-upgrade post_upgrade
     ```
+
+## Related docs
+
+[Classic Queue mirror settings](https://www.rabbitmq.com/ha.html#mirroring-arguments)
+
+[`rabbitmq-upgrade` (8)](https://www.rabbitmq.com/rabbitmq-upgrade.8.html)
+
+[Maintenance Mode](https://www.rabbitmq.com/upgrade.html#maintenance-mode)
