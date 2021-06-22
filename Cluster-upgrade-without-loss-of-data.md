@@ -42,10 +42,19 @@ Steps to take:
 
 3. Remove all *HA-mode policy* set in steps 1  and 2.
 4. Rebalance queues across the cluser (they are now all on `rabbit0`):
+     1. set a "fake" *HA-mode policy* with all nodes:
 
-    ```sh
-    [root@rabbit0]: rabbitmq-upgrade post_upgrade
-    ```
+            ```
+            ha-mode = "all"
+            ```
+
+        * wait for the policy to come into effect (monitor node mirror status)
+
+     2. Rebalance all queues:
+
+            ```sh
+            [root@rabbit0]: rabbitmq-upgrade post_upgrade
+            ```
 
 ## Related docs
 
