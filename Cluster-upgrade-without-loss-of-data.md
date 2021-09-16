@@ -5,7 +5,7 @@ Take the following steps to upgrade the cluster *without* losing data in the cur
 
 Steps to take:
 
-0. List all clients with `metricq-spy`
+0. List all clients with `metricq-discover`
 1. Upgrade and restart the node that hosts *the least* amount of queues.
    Assuming this is `rabbit0`:
     1. Migrate all *durable* queues (e.g. data queues) on `rabbit0` to *one of* the remaining nodes `rabbit1`, ..., `rabbitN`:
