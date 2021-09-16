@@ -57,6 +57,8 @@ Steps to take:
      [root@rabbit0]: rabbitmq-upgrade post_upgrade
      ```
 
+     4. Remove "fake" *HA-mode policy*
+
 ## Related docs
 
 [Classic Queue mirror settings](https://www.rabbitmq.com/ha.html#mirroring-arguments)
