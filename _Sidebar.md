@@ -2,7 +2,7 @@
   * [Metadata](/metricq/metricq/wiki/Metadata)
   * [Generic metric aggregation](/metricq/metricq/wiki/Concept-for-generic-metric-aggregation)
 * Howtos
-  * [Creating a new database]((/metricq/metricq/wiki/New-database)
+  * [Creating a new database](/metricq/metricq/wiki/New-database)
 * [RPC protocol](/metricq/metricq/wiki/RPC-Protocol)
   * [General](/metricq/metricq/wiki/RPC-Protocol#General)
   * [Database](/metricq/metricq/wiki/RPC-Protocol#db)
